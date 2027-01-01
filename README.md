@@ -237,32 +237,6 @@ Blame the cache, blame DNS, blame the dependencies, discover it was my fault, fi
 
 This is a politically sensitive matter.
 
-**What is the meaning of life?**
-
-42. Also, probably hot chocolate.
-
-## Selected professional qualifications
-
-- Certified Family IT Department.
-- Senior Executive Button Alignment Officer.
-- Internationally Unrecognised Jazz Enthusiast.
-- Chief Domain Registration Officer.
-- Australian Representative for Unnecessary Software Development.
-- Full-time Student, Part-time Server Administrator.
-- Experienced in making things that worked five minutes ago stop working.
-
-All qualifications are self-issued and completely worthless.
-
-## GitHub statistics that actually matter
-
-- Projects planned: Yes.
-- Projects in development: Also yes.
-- Projects that were supposed to take an afternoon: All of them.
-- Number of times I've rebuilt my portfolio: Classified.
-- Bugs fixed: Several.
-- Bugs introduced while fixing bugs: Several more.
-- Ducks: Not enough.
-
 ## Find me elsewhere
 
 [Personal website](https://lachiethurlow.com) · [Transnology](https://transnology.co) · [Acosta AI](https://heyacosta.com) · [Email me](mailto:hello@lachiethurlow.com)
